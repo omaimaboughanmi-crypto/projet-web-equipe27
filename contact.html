@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Travelia</title>
+    <link rel="stylesheet" href="css/style.css?v=10">
+    <script src="js/script.js?v=10" defer></script>
+</head>
+
+<body>
+
+    <!-- En-tête et navigation -->
+    <header>
+        <div class="logo">Travel<span>ia</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html?v=10">Accueil</a></li>
+                <li><a href="apropos.html?v=10">À propos</a></li>
+                <li><a href="services.html?v=10">Destinations</a></li>
+                <li><a href="galerie.html?v=10">Galerie</a></li>
+                <li><a href="contact.html?v=10" class="active">Contact</a></li>
+                <li><a href="favoris.html?v=10">Favoris</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Bannière -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Contactez-nous</h1>
+                <p>Votre prochaine aventure commence ici.</p>
+
+                <a href="#reservation" class="btn">
+                    Réserver un voyage
+                </a>
+            </div>
+        </section>
+
+        <!-- Formulaire de réservation -->
+        <section class="destinations" id="reservation">
+
+            <h2>Formulaire de réservation</h2>
+
+            <p class="subtitle">
+                Remplissez le formulaire pour préparer votre prochain voyage.
+            </p>
+
+            <form id="formContact" class="contact-form" novalidate>
+
+                <!-- Nom -->
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom"
+                           placeholder="Votre nom" required>
+                    <span id="erreurNom" class="erreur"></span>
+                </div>
+
+                <!-- Prénom -->
+                <div class="form-group">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom"
+                           placeholder="Votre prénom" required>
+                    <span id="erreurPrenom" class="erreur"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email"
+                           placeholder="exemple@email.com" required>
+                    <span id="erreurEmail" class="erreur"></span>
+                </div>
+
+                <!-- Téléphone -->
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone"
+                           placeholder="12345678" required>
+                    <span id="erreurTelephone" class="erreur"></span>
+                </div>
+
+                <!-- Date de naissance -->
+                <div class="form-group">
+                    <label for="date">Date de naissance</label>
+                    <input type="date" id="date" required>
+                    <span id="erreurDate" class="erreur"></span>
+                </div>
+
+                <!-- Genre -->
+                <fieldset class="form-group">
+                    <legend>Genre</legend>
+
+                    <div class="choices">
+                        <label>
+                            <input type="radio" name="genre"
+                                   value="Homme" required>
+                            Homme
+                        </label>
+
+                        <label>
+                            <input type="radio" name="genre"
+                                   value="Femme">
+                            Femme
+                        </label>
+                    </div>
+
+                    <span id="erreurGenre" class="erreur"></span>
+                </fieldset>
+
+                <!-- Centres d'intérêt -->
+                <fieldset class="form-group">
+                    <legend>Centres d'intérêt</legend>
+
+                    <div class="choices">
+
+                        <label>
+                            <input type="checkbox" name="interets"
+                                   value="Plage">
+                            Plage
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="interets"
+                                   value="Culture">
+                            Culture
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="interets"
+                                   value="Aventure">
+                            Aventure
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="interets"
+                                   value="Shopping">
+                            Shopping
+                        </label>
+
+                    </div>
+
+                    <span id="erreurInterets" class="erreur"></span>
+                </fieldset>
+
+                <!-- Destination -->
+                <div class="form-group">
+                    <label for="destination">Destination souhaitée</label>
+
+                    <select id="destination" required>
+                        <option value="">Choisir une destination</option>
+                        <option value="Paris">Paris</option>
+                        <option value="Istanbul">Istanbul</option>
+                        <option value="Dubai">Dubaï</option>
+                        <option value="Maldives">Maldives</option>
+                    </select>
+
+                    <span id="erreurDestination" class="erreur"></span>
+                </div>
+
+                <!-- Nombre de voyageurs -->
+                <div class="form-group">
+                    <label for="voyageurs">Nombre de voyageurs</label>
+                    <input type="number" id="voyageurs"
+                           min="1" max="20" value="1" required>
+                    <span id="erreurVoyageurs" class="erreur"></span>
+                </div>
+
+                <!-- Message -->
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+
+                    <textarea id="message" rows="5"
+                              placeholder="Décrivez votre voyage idéal..."
+                              required></textarea>
+
+                    <span id="erreurMessage" class="erreur"></span>
+                </div>
+
+                <!-- Boutons -->
+                <div class="form-buttons">
+
+                    <button type="submit" class="btn">
+                        Envoyer la demande
+                    </button>
+
+                    <button type="reset" class="btn btn-secondary">
+                        Réinitialiser
+                    </button>
+
+                </div>
+
+                <p id="succes" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Tableau des réservations -->
+        <section class="advantages">
+
+            <h2>Demandes de réservation</h2>
+
+            <p class="subtitle">
+                Les demandes validées apparaîtront dans ce tableau.
+            </p>
+
+            <div class="table-container">
+
+                <table id="tableResultats">
+
+                    <thead>
+                        <tr>
+                            <th>Nom</th>
+                            <th>Prénom</th>
+                            <th>E-mail</th>
+                            <th>Téléphone</th>
+                            <th>Naissance</th>
+                            <th>Genre</th>
+                            <th>Intérêts</th>
+                            <th>Destination</th>
+                            <th>Voyageurs</th>
+                            <th>Message</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="corpsTableau">
+                    </tbody>
+
+                </table>
+
+            </div>
+        </section>
+
+        <!-- Coordonnées -->
+        <section class="destinations">
+
+            <h2>Nos coordonnées</h2>
+
+            <div class="advantages-grid">
+
+                <article>
+                    <h3>Adresse</h3>
+                    <p>Tunis, Tunisie</p>
+                </article>
+
+                <article>
+                    <h3>E-mail</h3>
+                    <p>
+                        <a href="mailto:contact@travelia.example">
+                            contact@travelia.example
+                        </a>
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Horaires</h3>
+                    <p>Lundi - Samedi</p>
+                    <p>08h00 - 18h00</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+
+        <div>
+            <h3>Travelia</h3>
+            <p>Explorez le monde, créez vos souvenirs.</p>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p>Tunis, Tunisie</p>
+            <a href="mailto:contact@travelia.example">
+                contact@travelia.example
+            </a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Travelia - Tous droits réservés.
+        </p>
+
+    </footer>
+
+</body>
+</html>
