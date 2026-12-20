@@ -1,32 +1,30 @@
-# Travelia - Projet Web ESEN
+# Travelia - Projet Web ESEN - Équipe 27
 
 ## Thème
 
-Travelia est un site vitrine d'une agence de voyages fictive.
-
-Il permet aux visiteurs de découvrir des destinations,
-de consulter des offres, de gérer leurs favoris et de
-simuler une demande de réservation.
+Site vitrine d'une agence de voyages fictive permettant
+de découvrir des destinations, de consulter des offres,
+de gérer les favoris et de simuler des réservations.
 
 ## Lien du site en ligne
 
-URL prévue : https://omaimaboughanmi-crypto.github.io/Travelia-/
+https://omaimaboughanmi-crypto.github.io/projet-web-equipe27/
 
-## Membres de l'équipe
+## Membres de l'équipe 27
 
 | Nom et prénom | Rôle |
 |---|---|
-| À compléter | Chef de projet |
-| À compléter | Intégrateur HTML |
-| À compléter | Designer CSS |
-| À compléter | Développeur JavaScript |
+| Oumaima Boughanmi | Chef de projet |
+| Islem El Hafyene | Intégrateur HTML |
+| Sarra Bouajila | Designer CSS |
+| Salma El Amri | Développeur JavaScript |
 
 ## Répartition des tâches proposée
 
-- Membre 1 : Accueil, À propos, verifierNom et verifierEmail.
-- Membre 2 : Destinations, Galerie, verifierTelephone et verifierDate.
-- Membre 3 : Favoris, CSS, responsive, verifierGenre et verifierInterets.
-- Membre 4 : Contact, verifierMessage et gestion du tableau.
+- Oumaima Boughanmi : Accueil, À propos, verifierNom et verifierEmail.
+- Islem El Hafyene : Destinations, Galerie, verifierTelephone et verifierDate.
+- Sarra Bouajila : Favoris, CSS, responsive, verifierGenre et verifierInterets.
+- Salma El Amri : Contact, verifierMessage et gestion du tableau.
 
 ## Technologies utilisées
 
@@ -35,8 +33,6 @@ URL prévue : https://omaimaboughanmi-crypto.github.io/Travelia-/
 - JavaScript natif
 - Google Fonts
 - Git et GitHub
-
-Aucun framework ni base de données.
 
 ## Pages du site
 
@@ -60,32 +56,23 @@ Aucun framework ni base de données.
 - afficherDansTableau()
 - viderFormulaire()
 - supprimerLigne()
-- Recherche et filtrage des destinations.
-- Ajout et retrait des favoris.
 
 ## Bonus réalisés
 
-- Sixième page dédiée aux favoris.
-- Sauvegarde des favoris avec localStorage.
-- Filtrage par destination et par budget.
-- Animations CSS avec @keyframes.
+- Sixième page : Favoris.
+- Enregistrement des favoris avec localStorage.
+- Recherche par destination et filtrage par budget.
+- Animations CSS.
 - Transitions et effets au survol.
 - Design responsive.
 
-## Exécution locale
-
-Ouvrir index.html dans un navigateur ou lancer :
-
-    python3 -m http.server 8000
-
 ## Ressources
 
-- Photos de voyage : Unsplash.
-- Vidéo touristique : Pexels.
-- Police Poppins : Google Fonts.
+- Unsplash : photographies.
+- Pexels : vidéo touristique.
+- Google Fonts : police Poppins.
 
 ## Remarque
 
-Ce site est réalisé dans le cadre d'un projet pédagogique.
-Les prix sont fictifs et aucune réservation réelle
-n'est envoyée à une agence de voyages.
+Projet pédagogique réalisé à l'ESEN.
+Les prix et les réservations sont fictifs.
