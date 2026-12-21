@@ -19,12 +19,12 @@ https://omaimaboughanmi-crypto.github.io/projet-web-equipe27/
 | Sarra Bouajila | Designer CSS |
 | Salma El Amri | Intégrateur HTML  |
 
-## Répartition des tâches proposée
+## Répartition des tâches
 
-- Oumaima Boughanmi : Accueil, À propos, verifierNom et verifierEmail.
-- Islem El Hafyene : Destinations, Galerie, verifierTelephone et verifierDate.
+- Oumaima Boughanmi : coordination, planning, Accueil, À propos, verifierNom et verifierEmail.
+- Islem El Hafyene : Contact, verifierMessage, validation du formulaire et gestion du tableau.
 - Sarra Bouajila : Favoris, CSS, responsive, verifierGenre et verifierInterets.
-- Salma El Amri : Contact, verifierMessage et gestion du tableau.
+- Salma El Amri : Destinations, Galerie, verifierTelephone et verifierDate.
 
 ## Technologies utilisées
 
