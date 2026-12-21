@@ -15,9 +15,9 @@ https://omaimaboughanmi-crypto.github.io/projet-web-equipe27/
 | Nom et prénom | Rôle |
 |---|---|
 | Oumaima Boughanmi | Chef de projet |
-| Islem El Hafyene | Intégrateur HTML |
+| Islem El Hafyene | Développeur JavaScript|
 | Sarra Bouajila | Designer CSS |
-| Salma El Amri | Développeur JavaScript |
+| Salma El Amri | Intégrateur HTML  |
 
 ## Répartition des tâches proposée
 
